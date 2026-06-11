@@ -1,0 +1,46 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    backgound-color: #f4f4f9;
+    color: #333;
+    margin:0;
+    padding:0;
+} 
+header{
+    background-color:#007bff;
+    color:white
+    padding:20px;
+    text-align: center;
+}
+
+main{
+    padding: 20px;
+
+}
+# lista-transacoes {
+    list-style:nome;
+    padding:0;
+
+}
+
+transacao{
+    background-color: #fff;
+    border: 1px solid#ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba;
+}
+ transacao-info{
+    flex: -grow:1;
+ }
+ transacao-valor {
+    font-weight: bold;
+    color:#28a745;/*Cor verde para valores positivos */
+
+ }
+
+ .transacao-valor.negativo{
+    color: #dc3545;/*Cor vermelha para valores negativos*/
+ }

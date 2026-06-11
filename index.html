@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bem-vindo a um Pedaço da História ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Segoe UI', sans-serif;
+    background:linear-gradient(135deg,#120018,#2a003f,#000000);
+    position:relative;
+}
+
+/* Caixa da mensagem */
+.card{
+    width:90%;
+    max-width:700px;
+    padding:40px;
+    text-align:center;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.15);
+    border-radius:25px;
+    color:white;
+    z-index:10;
+    box-shadow:0 0 30px rgba(186,85,211,0.3);
+}
+
+.card h1{
+    font-size:3rem;
+    margin-bottom:20px;
+    color:#f5c7ff;
+}
+
+.card p{
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+/* Corações */
+.heart{
+    position:absolute;
+    width:25px;
+    height:25px;
+    background:#c77dff;
+    transform:rotate(45deg);
+    animation:float linear infinite;
+    opacity:0.7;
+}
+
+.heart::before,
+.heart::after{
+    content:'';
+    position:absolute;
+    width:25px;
+    height:25px;
+    background:#c77dff;
+    border-radius:50%;
+}
+
+.heart::before{
+    top:-12px;
+    left:0;
+}
+
+.heart::after{
+    left:-12px;
+    top:0;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh) rotate(45deg);
+    }
+    to{
+        transform:translateY(-120vh) rotate(45deg);
+    }
+}
+
+/* Responsivo */
+@media(max-width:768px){
+
+    .card{
+        padding:30px 25px;
+    }
+
+    .card h1{
+        font-size:2rem;
+    }
+
+    .card p{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>💜 Um Pedaço da História💜</h1>
+
+    <p>
+       Meu amor,
+
+        cada momento ao seu lado se transformou em uma lembrança especial,
+        gravada para sempre em meu coração. Entre sorrisos, conversas,
+        sonhos e desafios, construímos uma história única, feita de carinho,
+        respeito, cumplicidade e amor verdadeiro.
+
+        Você é aquela presença que ilumina meus dias, que traz paz aos meus
+        pensamentos e que faz tudo ter mais sentido. Ao seu lado aprendi que
+        o amor está nos pequenos gestos, nos abraços demorados, nos olhares
+        sinceros e na felicidade de simplesmente estar junto.
+
+        Que esta página represente apenas uma pequena parte de tudo o que
+        sinto por você. Cada palavra aqui carrega um pedaço do meu coração
+        e da gratidão por compartilhar a vida com alguém tão especial.
+    </p>
+</div>
+
+<script>
+// Cria corações flutuantes
+for(let i = 0; i < 40; i++){
+
+    const heart = document.createElement('div');
+    heart.classList.add('heart');
+
+    heart.style.left = Math.random() * 100 + 'vw';
+
+    const size = Math.random() * 20 + 10;
+
+    heart.style.width = size + 'px';
+    heart.style.height = size + 'px';
+
+    heart.style.animationDuration =
+        (Math.random() * 8 + 6) + 's';
+
+    heart.style.animationDelay =
+        Math.random() * 5 + 's';
+
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
